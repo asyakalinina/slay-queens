@@ -27,7 +27,8 @@ h1,h2{font-family:var(--display);font-weight:900;text-wrap:balance;text-transfor
 .on-black{--bd:var(--acid)} .on-acid{--bd:var(--ink)}
 .hard{border:3px solid var(--bd);box-shadow:6px 6px 0 var(--bd)}
 .px{font-family:var(--pixel);font-size:11px;line-height:1.6;text-transform:uppercase}
-button{font:inherit;color:inherit;cursor:pointer}
+html{touch-action:manipulation}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 .fx{position:fixed;left:0;top:0;pointer-events:none;z-index:50;font-size:26px;animation:fall .9s ease-in forwards}
 @keyframes fall{to{transform:translate(var(--dx),90px) rotate(var(--r)) scale(.3);opacity:0}}
