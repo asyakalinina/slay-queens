@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Даша и Ася продакшн</title>
+<meta name="claude:search" content="Одностраничный сайт-визитка дизайн-продакшна «Даша и Ася» в мемном зумерском неформальном стиле. Чёрный фон и кислотно-фиолетовый, нарисованные персонажи-стикеры основательниц, бегущие строки, блок «Лор персонажей» с шуточными фактами про Асю и Дашу, блок про пидиди пати, блок про татарскую кухню с хороводом эчпочмаков вокруг эчпочмака с всевидящим оком, прыгающий и танцующий красный стул и кнопка «слей» со счётчиком: на 67 нажатии на весь экран открывается мем 67 с рыжим котом. Открывается по QR-коду с телефона.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;800&family=Press+Start+2P&family=Rubik+Wet+Paint&family=Unbounded:wght@600;900&display=swap" rel="stylesheet">
+<style>
+/* Один мир: неформальный мем-плакат. Чёрный и кислотно-фиолетовый, единственное красное пятно — стул.
+   Раскладка: полосы чёрный/фиолетовый, стикеры под углом, жёсткие тени без размытия. */
+:root{
+  color-scheme:dark;
+  --ink:#0a0a0a; --white:#f6ecff; --acid:#a600ff; --neon:#cf8bff; --lilac:#e6c7ff; --deep:#3d0066; --red:#ff1f1f;
+  --display:"Unbounded","Arial Black",sans-serif;
+  --paint:"Rubik Wet Paint","Unbounded",sans-serif;
+  --pixel:"Press Start 2P","Courier New",monospace;
+  --body:"Golos Text",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--ink)}
+body{margin:0;background:var(--ink);color:var(--white);font-family:var(--body);font-size:18px;line-height:1.45;overflow-x:hidden}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--display);font-weight:900;text-wrap:balance;text-transform:uppercase}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+.on-black{--bd:var(--acid)} .on-acid{--bd:var(--ink)}
+.hard{border:3px solid var(--bd);box-shadow:6px 6px 0 var(--bd)}
+.px{font-family:var(--pixel);font-size:11px;line-height:1.6;text-transform:uppercase}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
+.fx{position:fixed;left:0;top:0;pointer-events:none;z-index:50;font-size:26px;animation:fall .9s ease-in forwards}
+@keyframes fall{to{transform:translate(var(--dx),90px) rotate(var(--r)) scale(.3);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="stk" x="-15%" y="-15%" width="130%" height="130%"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="d"/><feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <symbol id="can" viewBox="0 0 40 70"><g stroke="#0a0a0a" stroke-width="3" stroke-linejoin="round">
+    <rect x="6" y="8" width="28" height="56" rx="6" fill="currentColor"/><ellipse cx="20" cy="9" rx="12" ry="4" fill="#cfcfd6"/>
+    <path d="M22,20 L13,38 L20,38 L17,54 L28,33 L21,33Z" fill="var(--zap,#fff)" stroke-width="2"/></g></symbol>
+  <symbol id="ech" viewBox="0 0 100 90"><g stroke="#6b3d0e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M50,6 Q56,6 59,12 L94,74 Q98,84 86,84 L14,84 Q2,84 6,74 L41,12 Q44,6 50,6Z" fill="#e3a54e"/>
+    <path d="M50,20 Q54,20 56,24 L80,68 Q82,74 76,74 L24,74 Q18,74 20,68 L44,24 Q46,20 50,20Z" fill="#f0c070" stroke="none"/>
+    <path d="M50,12 L50,40 M12,81 L38,62 M88,81 L62,62" fill="none" stroke-width="3"/>
+    <circle cx="50" cy="56" r="9" fill="#8a4f1c"/></g></symbol>
+  <symbol id="chair" viewBox="0 0 60 92">
+    <rect x="18" y="52" width="6" height="30" fill="#a80d0d"/><rect x="36" y="52" width="6" height="30" fill="#a80d0d"/>
+    <rect x="9" y="4" width="42" height="42" rx="6" fill="#ff1f1f" stroke="#5c0000" stroke-width="2.5"/>
+    <rect x="16" y="11" width="28" height="6" rx="3" fill="#ff6b6b"/>
+    <rect x="5" y="44" width="50" height="11" rx="4" fill="#e01010" stroke="#5c0000" stroke-width="2.5"/>
+    <rect x="8" y="55" width="7" height="34" rx="2" fill="#ff1f1f" stroke="#5c0000" stroke-width="2.5"/>
+    <rect x="45" y="55" width="7" height="34" rx="2" fill="#ff1f1f" stroke="#5c0000" stroke-width="2.5"/>
+  </symbol>
+</svg>
+
+<style>
+.hero{position:relative;overflow:hidden;padding:36px 0 56px;border-bottom:3px solid var(--acid);
+  background-color:var(--ink);background-image:radial-gradient(#5a0d94 1.3px,transparent 1.4px);background-size:22px 22px}
+.hero .wrap{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.pov{background:var(--acid);color:var(--white);padding:8px 12px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(50px,15.5vw,150px);line-height:.92;color:var(--white);
+  -webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--acid),10px 10px 0 var(--deep)}
+.hero h1 span{display:inline-block;animation:wob 2.4s ease-in-out infinite}
+.hero h1 span:nth-of-type(2){animation-delay:-.8s;color:var(--neon)}
+.hero h1 span:last-child{animation-delay:-1.6s}
+@keyframes wob{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2.5deg) translateY(-4px)}}
+.sub{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
+.sub b{font-family:var(--paint);font-weight:400;font-size:clamp(30px,8.5vw,58px);line-height:1;color:var(--acid);text-shadow:0 0 18px rgba(166,0,255,.8)}
+.sub i{font-style:normal;background:var(--lilac);color:var(--ink);padding:6px 12px;font-weight:800;border:3px solid var(--acid);border-radius:999px;transform:rotate(3deg)}
+.lead{background:#140a1c;padding:14px 16px;max-width:30em;font-weight:600;font-size:clamp(18px,4.4vw,22px)}
+.badge{position:absolute;z-index:3;right:14px;top:22px;width:104px;height:104px;border-radius:50%;background:var(--acid);color:var(--white);
+  display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--display);font-weight:900;font-size:13px;line-height:1.15;text-transform:uppercase;
+  border:3px solid var(--lilac);box-shadow:4px 4px 0 var(--deep);animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#dvd{position:absolute;z-index:1;left:0;top:0;width:54px;height:83px;pointer-events:none;transform:translate(58vw,250px);will-change:transform;
+  filter:drop-shadow(0 0 12px rgba(255,31,31,.75))}
+#dvd svg{width:100%;height:100%;display:block;animation:spin 5s linear infinite}
+.pics{display:flex;gap:clamp(10px,4vw,30px);align-items:flex-end;margin:4px 0 10px}
+.st{position:relative;width:clamp(138px,40vw,240px);margin:0;filter:drop-shadow(5px 6px 0 var(--acid))}
+.st svg{display:block;width:100%;height:auto;overflow:visible}
+.st:nth-child(1){transform:rotate(-6deg);animation:st1 3s ease-in-out infinite}
+.st:nth-child(2){transform:rotate(5deg);animation:st2 3.4s ease-in-out infinite}
+@keyframes st1{50%{transform:rotate(-2deg) translateY(-7px) scale(1.03)}}
+@keyframes st2{50%{transform:rotate(9deg) translateY(-5px) scale(1.04)}}
+.st figcaption{position:absolute;left:50%;bottom:-10px;transform:translateX(-50%) rotate(-3deg);white-space:nowrap;
+  background:var(--ink);color:var(--neon);border:3px solid var(--lilac);padding:6px 9px;font-family:var(--pixel);font-size:10px;text-transform:uppercase}
+.st:nth-child(2) figcaption{transform:translateX(-50%) rotate(4deg);background:var(--lilac);color:var(--ink);border-color:var(--ink)}
+.st .tag{position:absolute;top:-6px;right:-8px;font-size:clamp(26px,7vw,40px);line-height:1;animation:spin 6s linear infinite}
+@media (min-width:900px){.pics{position:absolute;right:18px;top:120px;flex-direction:column;align-items:flex-end;gap:0;margin:0}
+  .st{width:200px}.st:nth-child(2){margin:-24px 70px 0 0}}
+@media (max-width:520px){.badge{width:84px;height:84px;font-size:10.5px;top:14px;right:10px}#dvd{width:42px;height:64px}}
+</style>
+<header class="hero on-black">
+  <div class="badge" aria-hidden="true">100%<br>вайб<br>0% кринж</div>
+  <div class="wrap">
+    <p class="px pov">pov: ты отсканил qr</p>
+    <h1><span>Даша</span><br><span>&amp;</span> <span>Ася</span></h1>
+    <p class="sub"><b>продакшн</b><i>делаем дизайн ⛓️</i></p>
+  </div>
+</header>
+
+<style>
+.ticker{overflow:hidden;white-space:nowrap;background:var(--acid);color:var(--white)}
+.ticker div{display:inline-block;padding:10px 0;font-family:var(--display);font-weight:600;font-size:15px;text-transform:uppercase;animation:run 22s linear infinite}
+.ticker.b{background:var(--ink);color:var(--neon);border-top:3px solid var(--acid);border-bottom:3px solid var(--acid)}
+.ticker.b div{animation-direction:reverse;animation-duration:30s}
+@keyframes run{to{transform:translateX(-50%)}}
+</style>
+<div class="ticker" aria-hidden="true"><div>слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ </div></div>
+
+<style>
+.who{background:var(--acid);padding:52px 0 60px}
+.who h2{color:var(--white);font-size:clamp(30px,8vw,60px);line-height:1;margin-bottom:28px;text-shadow:4px 4px 0 var(--ink)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,4vw,32px)}
+.me{background:var(--ink);padding:14px;display:flex;flex-direction:column;gap:8px;transition:transform .2s}
+.me:nth-child(1){transform:rotate(-2deg)}
+.me:nth-child(2){transform:rotate(2deg);background:var(--lilac);color:var(--ink)}
+.me:hover{transform:rotate(0) scale(1.03)}
+.me .face{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border:3px solid var(--acid);background:#22062f;
+  font-size:clamp(64px,20vw,130px);line-height:1;animation:bop 1.6s ease-in-out infinite}
+.me:nth-child(2) .face{border-color:var(--ink);animation-delay:-.8s}
+@keyframes bop{50%{transform:translateY(-6px) rotate(3deg)}}
+.me .face svg{display:block;width:92%;height:auto;overflow:visible}
+.me:nth-child(2) .face{background:var(--acid)}
+.night{margin-top:34px;text-align:center;font-family:var(--paint);font-size:clamp(26px,7.4vw,52px);line-height:1.1;color:var(--ink);text-shadow:0 0 18px rgba(246,236,255,.75);animation:wob 3s ease-in-out infinite}
+.me h3{font-family:var(--display);font-weight:900;font-size:clamp(24px,6.5vw,40px);text-transform:uppercase;line-height:1}
+.me p{font-weight:600;font-size:clamp(15px,3.8vw,18px)}
+</style>
+<section class="who on-acid">
+  <div class="wrap">
+    <h2>Кто мы такие ваще</h2>
+    <div class="duo">
+      <div class="me hard"><div class="face"><svg viewBox="-12 22 224 224" role="img" aria-label="Нарисованный персонаж-стикер: девушка с тёмными волнистыми волосами в тёмных очках и чёрном платье"><g filter="url(#stk)" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M48,92 C40,36 160,36 152,92 C172,118 150,140 166,166 C152,180 140,170 130,178 L70,178 C60,170 48,180 34,166 C50,140 28,118 48,92Z" fill="#4a2a1f"/>
+<rect x="90" y="126" width="20" height="26" fill="#ffd9c4"/>
+<ellipse cx="100" cy="170" rx="36" ry="18" fill="#ffd9c4"/>
+<path d="M68,236 L72,170 Q100,184 128,170 L132,236Z" fill="#17131c"/>
+<path d="M90,140 L110,140" stroke-width="6"/>
+<ellipse cx="100" cy="92" rx="44" ry="42" fill="#ffd9c4"/>
+<path d="M56,94 C50,48 90,42 100,56 C110,42 150,48 144,94 C136,74 118,66 100,58 C82,66 64,74 56,94Z" fill="#4a2a1f"/>
+<path d="M70,168 Q30,150 54,102" fill="none" stroke-width="19"/><path d="M70,168 Q30,150 54,102" fill="none" stroke="#ffd9c4" stroke-width="11"/>
+<path d="M130,168 Q170,150 146,102" fill="none" stroke-width="19"/><path d="M130,168 Q170,150 146,102" fill="none" stroke="#ffd9c4" stroke-width="11"/>
+<rect x="60" y="80" width="34" height="24" rx="10" fill="#0a0a0a"/><rect x="106" y="80" width="34" height="24" rx="10" fill="#0a0a0a"/><path d="M94,88 L106,88"/>
+<path d="M67,90 l9,-4 M113,90 l9,-4" stroke="#cf8bff" stroke-width="3"/>
+<circle cx="54" cy="100" r="9" fill="#ffd9c4"/><circle cx="146" cy="100" r="9" fill="#ffd9c4"/>
+<path d="M90,118 Q101,125 111,115" fill="none" stroke="#c2185b"/>
+</g></svg></div><h3>Даша</h3><p>варю атаракс и отрываю прозрачную</p></div>
+      <div class="me hard"><div class="face"><svg viewBox="-12 22 224 224" role="img" aria-label="Нарисованный персонаж-стикер: девушка с длинными светлыми волосами, серьгами-кольцами и в чёрном топе"><g filter="url(#stk)" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M52,96 C46,32 154,32 148,96 L158,224 Q132,234 122,224 L78,224 Q68,234 42,224Z" fill="#f2d48f"/>
+<rect x="90" y="128" width="20" height="28" fill="#ffe0cc"/>
+<ellipse cx="100" cy="178" rx="46" ry="18" fill="#ffe0cc"/>
+<path d="M72,236 L76,182 L92,152 L108,152 L124,182 L128,236Z" fill="#17131c"/>
+<path d="M50,190 Q44,212 48,236 L70,236 L73,192Z M150,190 Q156,212 152,236 L130,236 L127,192Z" fill="#17131c"/>
+<ellipse cx="100" cy="92" rx="44" ry="44" fill="#ffe0cc"/>
+<ellipse cx="72" cy="108" rx="8" ry="5" fill="#ff9db5" stroke="none" opacity=".7"/><ellipse cx="128" cy="108" rx="8" ry="5" fill="#ff9db5" stroke="none" opacity=".7"/>
+<path d="M75,94 A7,7 0 0 0 89,94Z M111,94 A7,7 0 0 0 125,94Z" fill="#2b2b2b" stroke-width="2"/>
+<path d="M71,93 Q82,87 93,93 M71,93 l-6,-4 M107,93 Q118,87 129,93 M129,93 l6,-4" fill="none"/>
+<path d="M70,80 Q82,75 93,81 M107,81 Q118,75 130,80" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<path d="M85,120 Q93,111 100,116 Q107,111 115,120 Q100,133 85,120Z" fill="#ff7aa2" stroke-width="3"/>
+<path d="M100,48 C76,48 58,66 56,100 C54,140 50,182 56,216 C66,200 66,150 68,106 C72,82 84,64 100,58Z" fill="#f2d48f"/>
+<path d="M100,48 C124,48 142,66 144,100 C146,140 150,182 144,216 C134,200 134,150 132,106 C128,82 116,64 100,58Z" fill="#f2d48f"/>
+<circle cx="56" cy="128" r="12" fill="none" stroke="#ffd23f"/><circle cx="144" cy="128" r="12" fill="none" stroke="#ffd23f"/>
+</g></svg></div><h3>Ася</h3><p>контролирую фавелы и чтобы Даша отрывала прозрачную</p></div>
+    </div>
+    <p class="night">не бойтесь ночи, ведь мы рядом 🌙</p>
+  </div>
+</section>
+
+<style>
+.lore{background:var(--ink);padding:52px 0 60px}
+.lore h2{font-size:clamp(30px,8vw,60px);line-height:1;margin-bottom:26px;text-shadow:4px 4px 0 var(--acid)}
+.pers{display:flex;flex-direction:column;gap:16px;margin-bottom:38px}
+.pers:last-child{margin-bottom:0}
+.pers header{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.pers h3{font-family:var(--display);font-weight:900;font-size:clamp(28px,8vw,48px);line-height:1;text-transform:uppercase;color:var(--neon)}
+.pers header span{background:var(--acid);padding:6px 9px;transform:rotate(-3deg)}
+.facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.fact{background:#140a1c;padding:14px 12px 16px;display:flex;flex-direction:column;gap:10px;transition:transform .2s}
+.fact:nth-child(odd){transform:rotate(-1.5deg)}.fact:nth-child(even){transform:rotate(1.5deg)}
+.fact:hover{transform:rotate(0) scale(1.05)}
+.fact .ic{height:76px;display:flex;align-items:center;justify-content:center;gap:4px;font-size:44px;line-height:1;animation:bop 1.8s ease-in-out infinite}
+.fact:nth-child(even) .ic{animation-delay:-.9s}
+.fact .ic svg{height:74px;width:auto;display:block}
+.fact b{font-family:var(--pixel);font-size:10px;line-height:1.6;text-transform:uppercase;color:var(--neon);font-weight:400}
+.fact p{font-size:16px;line-height:1.3;font-weight:600}
+.hand{display:flex}
+.hand i{font-style:normal;width:30px;height:44px;margin-left:-9px;background:#fff;color:#0a0a0a;border:2px solid #0a0a0a;border-radius:5px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--body);font-weight:800;font-size:13px;line-height:1.05;
+  transform:rotate(calc((var(--i) - 2)*9deg)) translateY(calc((var(--i) - 2)*(var(--i) - 2)*3px));box-shadow:2px 2px 0 var(--acid)}
+.hand i:first-child{margin-left:0}
+.debt{font-family:var(--pixel);font-size:10px;color:var(--red);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:.25}}
+</style>
+<section class="lore on-black">
+  <div class="wrap">
+    <h2>Лор персонажей</h2>
+    <div class="pers">
+      <header><h3>Ася</h3><span class="px">она же Флеш</span></header>
+      <ul class="facts">
+        <li class="fact hard"><div class="ic" aria-hidden="true"><span class="hand"><i style="--i:0">10<br>♠</i><i style="--i:1">J<br>♠</i><i style="--i:2">Q<br>♠</i><i style="--i:3">K<br>♠</i><i style="--i:4">A<br>♠</i></span></div><b>погоняло</b><p>Ася Флеш в узких кругах. Готов рискнуть? Расширим.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">🧜‍♀️🌊</div><b>мейн</b><p>Топ 1 Нами WR. Кидаю бабл в свои страхи.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">🇧🇷💸</div><b>золотая ручка</b><p>Один бразильский картель до сих пор должен. Счётчик тикает.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">🕶️🤝</div><b>должность</b><p>Решит любые вопросы. Базару нет.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">🍼🎤</div><b>статус</b><p>Мамасита. Ваших детей накормит, уложит и научит читать рэп.</p></li>
+      </ul>
+    </div>
+    <div class="pers">
+      <header><h3>Даша</h3><span class="px">она же Провизор</span></header>
+      <ul class="facts">
+        <li class="fact hard"><div class="ic" aria-hidden="true">🖥️🖱️</div><b>скилл</b><p>Опытный пользователь ПК. Умеет выключить и включить.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true"><svg viewBox="0 0 40 80"><g stroke="#0a0a0a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M15,17 C8,22 7,26 7,32 L7,70 Q7,76 13,76 L27,76 Q33,76 33,70 L33,32 C33,26 32,22 25,17Z" fill="#e3f6ff"/><path d="M7,34 L33,34 L33,70 Q33,76 27,76 L13,76 Q7,76 7,70Z" fill="#4fc3ff"/><rect x="7" y="44" width="26" height="15" fill="#a600ff"/><rect x="15" y="11" width="10" height="6" fill="#e3f6ff"/><rect x="13" y="3" width="14" height="8" rx="2" fill="#2f7bff"/><path d="M12,26 L12,38 M12,64 L12,70" stroke="#fff" stroke-width="2.5"/></g></svg>💧</div><b>топливо</b><p>Вода. Пьёт дофига, даже в дом приносит свои бутылки.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">⚗️🧪</div><b>хобби</b><p>Домашняя лаборатория. Что в колбе, лучше не спрашивать.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">💅🦅</div><b>оружие</b><p>Когти. Длинные. По клавиатуре попадает, как — загадка.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">📝✍️</div><b>почерк</b><p>Накатает рецепт официально, без вопросов.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="ticker b" aria-hidden="true"><div>а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ </div></div>
+
+<style>
+.party{position:relative;overflow:hidden;padding:56px 0 0;background:var(--ink);animation:strobe 1.2s steps(1) infinite}
+@keyframes strobe{0%{background:#0a0a0a}50%{background:#1c0330}}
+.party .wrap{display:flex;flex-direction:column;gap:16px;align-items:flex-start;position:relative;z-index:1}
+.party .px{background:var(--acid);padding:8px 12px;transform:rotate(-2deg)}
+.party h2{font-size:clamp(34px,10vw,92px);line-height:.95;color:var(--white);text-shadow:4px 4px 0 var(--acid),8px 8px 0 var(--deep)}
+.party h2 em{font-family:var(--paint);font-style:normal;font-weight:400;color:var(--neon);text-transform:none;display:inline-block;animation:wob 1.2s ease-in-out infinite}
+.party .say{max-width:28em;font-weight:600;font-size:clamp(18px,4.4vw,22px);color:var(--lilac)}
+.floor{display:flex;justify-content:center;align-items:flex-end;gap:clamp(16px,7vw,70px);margin-top:26px;padding:0 18px;border-bottom:10px solid var(--acid)}
+.ball{font-size:clamp(46px,12vw,80px);line-height:1;align-self:flex-start;animation:swing 2s ease-in-out infinite;transform-origin:50% -40px}
+@keyframes swing{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+.dance{width:clamp(96px,28vw,170px);aspect-ratio:60/92;transform-origin:50% 100%;animation:dance .7s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(255,31,31,.7))}
+.dance svg{width:100%;height:100%;display:block}
+@keyframes dance{0%,100%{transform:rotate(-9deg) translateY(0) scaleY(1)}25%{transform:rotate(0) translateY(-18px) scaleY(1.06)}50%{transform:rotate(9deg) translateY(0) scaleY(.94)}75%{transform:rotate(0) translateY(-10px) scaleY(1.04)}}
+</style>
+<section class="party on-black">
+  <div class="wrap">
+    <p class="px">доп. услуга</p>
+    <h2>Организуем <em>пидиди пати</em></h2>
+    <p class="say">Вход по приглашениям. Дресс-код: чёрное. Красный стул занят, он тут главный.</p>
+  </div>
+  <div class="floor" aria-hidden="true">
+    <span class="ball">🪩</span>
+    <div class="dance"><svg><use href="#chair"/></svg></div>
+    <span class="ball" style="animation-delay:-1s">🪩</span>
+  </div>
+</section>
+
+<style>
+.tat{background:var(--ink);padding:56px 0 60px;overflow:hidden;text-align:center}
+.tat .wrap{display:flex;flex-direction:column;align-items:center;gap:14px}
+.tat h2{font-size:clamp(28px,8vw,64px);line-height:1;text-shadow:4px 4px 0 var(--acid)}
+.tat h2 em{font-family:var(--paint);font-style:normal;font-weight:400;color:#f0c070;text-transform:none}
+.orbit{position:relative;width:min(100%,380px);aspect-ratio:1;margin:6px auto 0;--r1:29%;--r2:43%}
+.orbit .rays{position:absolute;inset:6%;border-radius:50%;background:repeating-conic-gradient(rgba(166,0,255,.55) 0 8deg,transparent 8deg 20deg);
+  -webkit-mask:radial-gradient(circle,#000 20%,transparent 68%);mask:radial-gradient(circle,#000 20%,transparent 68%);animation:spin 24s linear infinite}
+.orbit i{position:absolute;left:50%;top:50%;width:13%;margin:-5.8% 0 0 -6.5%;animation:orb 14s linear infinite}
+.orbit i.o2{width:10.5%;margin:-4.7% 0 0 -5.25%;animation:orb2 22s linear infinite}
+.orbit i svg{display:block;width:100%;height:auto;animation:spin 5s linear infinite reverse}
+@keyframes orb{from{transform:rotate(var(--a)) translateX(calc(min(100vw - 36px,380px)*.29))}to{transform:rotate(calc(var(--a) + 360deg)) translateX(calc(min(100vw - 36px,380px)*.29))}}
+@keyframes orb2{from{transform:rotate(var(--a)) translateX(calc(min(100vw - 36px,380px)*.43))}to{transform:rotate(calc(var(--a) - 360deg)) translateX(calc(min(100vw - 36px,380px)*.43))}}
+.orbit .eye{position:absolute;left:50%;top:50%;width:40%;transform:translate(-50%,-54%);filter:drop-shadow(0 0 22px rgba(240,192,112,.8));animation:pulse 2.4s ease-in-out infinite}
+.orbit .eye svg{display:block;width:100%;height:auto}
+.orbit .eye .lid{animation:wink 4s steps(1) infinite;transform-origin:50px 56px}
+@keyframes wink{0%,92%{transform:scaleY(1)}94%,98%{transform:scaleY(.1)}}
+.orbit .eye{animation-name:eyep}
+@keyframes eyep{0%,100%{transform:translate(-50%,-54%) scale(1)}50%{transform:translate(-50%,-54%) scale(1.07)}}
+.tat .say{max-width:26em;font-weight:600;font-size:clamp(18px,4.4vw,22px);color:var(--lilac)}
+.tat .px{background:var(--acid);padding:8px 12px;transform:rotate(-2deg)}
+</style>
+<section class="tat on-black">
+  <div class="wrap">
+    <h2>Преисполнены в <em>татарской кухне</em></h2>
+    <div class="orbit" aria-hidden="true">
+      <div class="rays"></div>
+      <i style="--a:0deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:45deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:90deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:135deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:180deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:225deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:270deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:315deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i>
+      <i class="o2" style="--a:15deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:45deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:75deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:105deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:135deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:165deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:195deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:225deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:255deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:285deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:315deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i class="o2" style="--a:345deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i>
+      <div class="eye"><svg viewBox="0 0 100 90"><g stroke="#6b3d0e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M50,6 Q56,6 59,12 L94,74 Q98,84 86,84 L14,84 Q2,84 6,74 L41,12 Q44,6 50,6Z" fill="#e3a54e"/>
+        <path d="M50,20 Q54,20 56,24 L80,68 Q82,74 76,74 L24,74 Q18,74 20,68 L44,24 Q46,20 50,20Z" fill="#f0c070" stroke="none"/>
+        <path d="M50,12 L50,28 M12,81 L26,71 M88,81 L74,71" fill="none" stroke-width="3"/>
+        <g class="lid"><path d="M28,56 Q50,36 72,56 Q50,74 28,56Z" fill="#fff" stroke-width="3"/><circle cx="50" cy="56" r="8" fill="#a600ff" stroke-width="2.5"/><circle cx="50" cy="56" r="3" fill="#0a0a0a" stroke="none"/></g>
+        <path d="M36,42 L32,36 M50,37 L50,30 M64,42 L68,36" fill="none" stroke-width="2.5"/>
+      </g></svg></div>
+    </div>
+    <p class="px">эчпочмаки — это база</p>
+    <p class="say">Лепим сами. Три угла, истина одна.</p>
+  </div>
+</section>
+
+<style>
+.slay{background:var(--acid);padding:52px 0 60px;text-align:center}
+.slay .wrap{display:flex;flex-direction:column;align-items:center;gap:20px}
+.slay h2{font-size:clamp(28px,7.5vw,56px);line-height:1.02;text-shadow:4px 4px 0 var(--ink)}
+#slay{background:var(--ink);color:var(--neon);font-family:var(--display);font-weight:900;font-size:clamp(26px,8vw,48px);text-transform:uppercase;
+  padding:18px 34px;border:3px solid var(--white);border-radius:999px;box-shadow:0 8px 0 var(--deep);transition:transform .08s,box-shadow .08s;animation:pulse 1.4s ease-in-out infinite}
+#slay:active{transform:translateY(6px);box-shadow:0 2px 0 var(--deep)}
+@keyframes pulse{50%{transform:scale(1.05) rotate(-1.5deg)}}
+.count{background:var(--ink);color:var(--neon);padding:10px 14px}
+.count output{color:var(--white)}
+</style>
+<section class="slay on-acid">
+  <div class="wrap">
+    <h2>Оцени наш вайб</h2>
+    <button id="slay" type="button">слей 💅</button>
+    <p class="px count">уровень слея: <output id="n">0</output></p>
+    <p class="px" style="color:var(--ink)">дотапай до 67</p>
+  </div>
+</section>
+
+<style>
+.end{background:var(--ink);padding:52px 0 64px}
+.end .wrap{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.end h2{font-size:clamp(30px,8.5vw,68px);line-height:1}
+.end h2 em{font-family:var(--paint);font-style:normal;font-weight:400;color:var(--acid);text-transform:none;text-shadow:0 0 18px rgba(166,0,255,.8)}
+.end p{max-width:30em;font-size:clamp(18px,4.4vw,22px)}
+.end .px{color:var(--neon)}
+</style>
+<footer class="end">
+  <div class="wrap">
+    <h2>Нужен дизайн? <em>Пиши нам</em></h2>
+    <p>Найди Дашу или Асю и скажи кодовое слово «имба». Дальше мы сами.</p>
+    <p class="px">даша и ася продакшн · сделано с вайбом</p>
+  </div>
+</footer>
+
+<style>
+.six7[hidden]{display:none}
+.six7{position:fixed;inset:0;z-index:100;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;
+  background:#0a0a0a;animation:flash67 .7s steps(1) infinite;cursor:pointer;text-align:center}
+@keyframes flash67{50%{background:#3d0066}}
+.six7 .r{position:absolute;top:-80px;font-family:var(--display);font-weight:900;color:var(--acid);opacity:.85;animation:rain67 linear infinite;pointer-events:none}
+.six7 .r:nth-child(3n){color:var(--lilac)}.six7 .r:nth-child(5n){color:var(--red)}
+@keyframes rain67{to{transform:translateY(calc(100vh + 160px)) rotate(360deg)}}
+.six7 .top{position:relative;font-family:Impact,"Arial Narrow Bold",var(--display);font-weight:900;font-size:clamp(46px,15vw,130px);line-height:1;color:#fff;
+  -webkit-text-stroke:3px #000;paint-order:stroke fill;text-shadow:4px 4px 0 #000;animation:shake67 .18s linear infinite}
+@keyframes shake67{25%{transform:translate(-3px,2px) rotate(-1deg)}75%{transform:translate(3px,-2px) rotate(1deg)}}
+.six7 .cat{position:relative;width:min(78vw,440px);animation:zoom67 .7s ease-in-out infinite}
+.six7 .cat img{display:block;width:100%;height:auto;border:4px solid #fff;box-shadow:8px 8px 0 var(--acid)}
+@keyframes zoom67{50%{transform:scale(1.12) rotate(-3deg)}}
+.six7 .hands{position:relative;display:flex;gap:26px;font-size:clamp(44px,12vw,80px);line-height:1}
+.six7 .hands span{animation:jug67 .5s ease-in-out infinite alternate}
+.six7 .hands span:last-child{animation-direction:alternate-reverse}
+@keyframes jug67{from{transform:translateY(-16px)}to{transform:translateY(16px)}}
+.six7 .ss{position:relative;font-family:var(--paint);font-size:clamp(34px,10vw,84px);line-height:1;color:var(--neon);text-shadow:0 0 20px var(--acid)}
+.six7 .px{position:relative;color:var(--white);margin-top:6px}
+</style>
+<div class="six7" id="six7" role="dialog" aria-label="Мем 67" hidden>
+  <div class="cat"><img src="cat-67.gif" width="320" height="236" alt="Мем: рыжий кот машет лапой, сверху надпись 67676767"></div>
+  <p class="hands" aria-hidden="true"><span>🫴</span><span>🫴</span></p>
+  <p class="ss">six seveeeen</p>
+  <p class="px">тапни, чтобы закрыть</p>
+</div>
+
+<script>
+(function(){
+  var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var EM=['✨','💜','🖤','⛓️','🦇','🪑','😈','🔮'];
+  function pop(x,y,n){
+    if(calm)return;
+    for(var i=0;i<n;i++){var s=document.createElement('span');s.className='fx';s.textContent=EM[Math.random()*EM.length|0];
+      s.style.left=(x-13)+'px';s.style.top=(y-13)+'px';
+      s.style.setProperty('--dx',(Math.random()*160-80)+'px');s.style.setProperty('--r',(Math.random()*240-120)+'deg');
+      document.body.appendChild(s);setTimeout(function(e){e.remove()},900,s)}
+  }
+  var last=0;
+  addEventListener('pointermove',function(e){var t=Date.now();if(t-last>70){last=t;pop(e.clientX,e.clientY,1)}},{passive:true});
+
+  var b=document.getElementById('slay'),o=document.getElementById('n'),n=0;
+  b.addEventListener('click',function(){if(n<67)n++;o.textContent=n===67?'67 — максимум':n;if(n===67)six7();
+    var r=b.getBoundingClientRect();pop(r.left+r.width/2,r.top+r.height/2,10)});
+
+  var ov=document.getElementById('six7'),tm;
+  function six7(){
+    if(!ov.querySelector('.r'))for(var i=0;i<34;i++){var r=document.createElement('span');r.className='r';r.textContent='67';
+      r.style.left=(Math.random()*96)+'%';r.style.fontSize=(22+Math.random()*52)+'px';
+      r.style.animationDuration=(1.3+Math.random()*1.8)+'s';r.style.animationDelay=(-Math.random()*3)+'s';ov.insertBefore(r,ov.firstChild)}
+    ov.hidden=false;clearTimeout(tm);tm=setTimeout(function(){ov.hidden=true},8000)}
+  ov.addEventListener('click',function(){ov.hidden=true});
+  addEventListener('keydown',function(e){if(e.key==='Escape')ov.hidden=true});
+
+})();
+</script>
+</body>
+</html>
