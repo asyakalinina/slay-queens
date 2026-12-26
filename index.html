@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Даша и Ася продакшн</title>
-<meta name="claude:search" content="Одностраничный сайт-визитка дизайн-продакшна «Даша и Ася» в мемном зумерском неформальном стиле. Чёрный фон и кислотно-фиолетовый, нарисованные персонажи-стикеры основательниц, бегущие строки, блок «Лор персонажей» с шуточными фактами про Асю и Дашу, блок про пидиди пати, блок про татарскую кухню с хороводом эчпочмаков вокруг эчпочмака с всевидящим оком, прыгающий и танцующий красный стул и кнопка «слей» со счётчиком: на 67 нажатии на весь экран открывается мем 67 с рыжим котом. Открывается по QR-коду с телефона.">
+<meta name="claude:search" content="Одностраничный сайт-визитка дизайн-продакшна «Даша и Ася» в мемном зумерском неформальном стиле. Чёрный фон и кислотно-фиолетовый, нарисованные персонажи-стикеры основательниц, бегущие строки, блок «Лор персонажей» с шуточными фактами про Асю и Дашу, блок про пидиди пати, блок про татарскую кухню с хороводом эчпочмаков вокруг эчпочмака с всевидящим оком, прыгающий и танцующий красный стул и кнопка «слей» со счётчиком: на 67 нажатии на весь экран открывается мем 67 с рыжим котом. Есть переключатель языка: русский и португальский. Открывается по QR-коду с телефона.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;800&family=Press+Start+2P&family=Rubik+Wet+Paint&family=Unbounded:wght@600;900&display=swap" rel="stylesheet">
 <style>
@@ -59,7 +59,9 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 .hero{position:relative;overflow:hidden;padding:36px 0 56px;border-bottom:3px solid var(--acid);
   background-color:var(--ink);background-image:radial-gradient(#5a0d94 1.3px,transparent 1.4px);background-size:22px 22px}
 .hero .wrap{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
-.pov{background:var(--acid);color:var(--white);padding:8px 12px;transform:rotate(-2deg)}
+.lang{display:flex;border:3px solid var(--lilac);box-shadow:4px 4px 0 var(--deep);transform:rotate(-2deg)}
+.lang button{background:var(--ink);color:var(--lilac);padding:10px 13px;border:0}
+.lang button.on{background:var(--acid);color:var(--white)}
 .hero h1{font-size:clamp(50px,15.5vw,150px);line-height:.92;color:var(--white);
   -webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--acid),10px 10px 0 var(--deep)}
 .hero h1 span{display:inline-block;animation:wob 2.4s ease-in-out infinite}
@@ -93,11 +95,11 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 @media (max-width:520px){.badge{width:84px;height:84px;font-size:10.5px;top:14px;right:10px}#dvd{width:42px;height:64px}}
 </style>
 <header class="hero on-black">
-  <div class="badge" aria-hidden="true">100%<br>вайб<br>0% кринж</div>
+  <div class="badge" aria-hidden="true" data-pt="100%&lt;br&gt;vibe&lt;br&gt;0% cringe">100%<br>вайб<br>0% кринж</div>
   <div class="wrap">
-    <p class="px pov">pov: ты отсканил qr</p>
-    <h1><span>Даша</span><br><span>&amp;</span> <span>Ася</span></h1>
-    <p class="sub"><b>продакшн</b><i>делаем дизайн ⛓️</i></p>
+    <div class="lang" id="lang" role="group" aria-label="Язык / Idioma"><button type="button" class="px on" data-l="ru" aria-pressed="true">RU 🇷🇺</button><button type="button" class="px" data-l="pt" aria-pressed="false">PT 🇧🇷</button></div>
+    <h1><span data-pt="Dasha">Даша</span><br><span>&amp;</span> <span data-pt="Asya">Ася</span></h1>
+    <p class="sub"><b data-pt="produções">продакшн</b><i data-pt="fazemos design ⛓️">делаем дизайн ⛓️</i></p>
   </div>
 </header>
 
@@ -108,7 +110,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 .ticker.b div{animation-direction:reverse;animation-duration:30s}
 @keyframes run{to{transform:translateX(-50%)}}
 </style>
-<div class="ticker" aria-hidden="true"><div>слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ </div></div>
+<div class="ticker" aria-hidden="true"><div data-pt="slay ✦ brabo ✦ vibe ✦ é isso ✦ design ✦ festa do p. diddy ✦ cadeira vermelha ✦ dasha e asya ✦ slay ✦ brabo ✦ vibe ✦ é isso ✦ design ✦ festa do p. diddy ✦ cadeira vermelha ✦ dasha e asya ✦ slay ✦ brabo ✦ vibe ✦ é isso ✦ design ✦ festa do p. diddy ✦ cadeira vermelha ✦ dasha e asya ✦ slay ✦ brabo ✦ vibe ✦ é isso ✦ design ✦ festa do p. diddy ✦ cadeira vermelha ✦ dasha e asya ✦ ">слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ </div></div>
 
 <style>
 .who{background:var(--acid);padding:52px 0 60px}
@@ -130,7 +132,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 </style>
 <section class="who on-acid">
   <div class="wrap">
-    <h2>Кто мы такие ваще</h2>
+    <h2 data-pt="Quem somos nós, afinal">Кто мы такие ваще</h2>
     <div class="duo">
       <div class="me hard"><div class="face"><svg viewBox="-12 22 224 224" role="img" aria-label="Нарисованный персонаж-стикер: девушка с тёмными волнистыми волосами в тёмных очках и чёрном платье"><g filter="url(#stk)" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
 <path d="M48,92 C40,36 160,36 152,92 C172,118 150,140 166,166 C152,180 140,170 130,178 L70,178 C60,170 48,180 34,166 C50,140 28,118 48,92Z" fill="#4a2a1f"/>
@@ -146,7 +148,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 <path d="M67,90 l9,-4 M113,90 l9,-4" stroke="#cf8bff" stroke-width="3"/>
 <circle cx="54" cy="100" r="9" fill="#ffd9c4"/><circle cx="146" cy="100" r="9" fill="#ffd9c4"/>
 <path d="M90,118 Q101,125 111,115" fill="none" stroke="#c2185b"/>
-</g></svg></div><h3>Даша</h3><p>варю атаракс и отрываю прозрачную</p></div>
+</g></svg></div><h3 data-pt="Dasha">Даша</h3><p data-pt="cozinho atarax e arranco a transparente">варю атаракс и отрываю прозрачную</p></div>
       <div class="me hard"><div class="face"><svg viewBox="-12 22 224 224" role="img" aria-label="Нарисованный персонаж-стикер: девушка с длинными светлыми волосами, серьгами-кольцами и в чёрном топе"><g filter="url(#stk)" stroke="#0a0a0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
 <path d="M52,96 C46,32 154,32 148,96 L158,224 Q132,234 122,224 L78,224 Q68,234 42,224Z" fill="#f2d48f"/>
 <rect x="90" y="128" width="20" height="28" fill="#ffe0cc"/>
@@ -162,9 +164,9 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 <path d="M100,48 C76,48 58,66 56,100 C54,140 50,182 56,216 C66,200 66,150 68,106 C72,82 84,64 100,58Z" fill="#f2d48f"/>
 <path d="M100,48 C124,48 142,66 144,100 C146,140 150,182 144,216 C134,200 134,150 132,106 C128,82 116,64 100,58Z" fill="#f2d48f"/>
 <circle cx="56" cy="128" r="12" fill="none" stroke="#ffd23f"/><circle cx="144" cy="128" r="12" fill="none" stroke="#ffd23f"/>
-</g></svg></div><h3>Ася</h3><p>контролирую фавелы и чтобы Даша отрывала прозрачную</p></div>
+</g></svg></div><h3 data-pt="Asya">Ася</h3><p data-pt="controlo as favelas e garanto que a Dasha arranque a transparente">контролирую фавелы и чтобы Даша отрывала прозрачную</p></div>
     </div>
-    <p class="night">не бойтесь ночи, ведь мы рядом 🌙</p>
+    <p class="night" data-pt="não tenham medo da noite, a gente está por perto 🌙">не бойтесь ночи, ведь мы рядом 🌙</p>
   </div>
 </section>
 
@@ -195,31 +197,31 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 </style>
 <section class="lore on-black">
   <div class="wrap">
-    <h2>Лор персонажей</h2>
+    <h2 data-pt="Lore das personagens">Лор персонажей</h2>
     <div class="pers">
-      <header><h3>Ася</h3><span class="px">она же Флеш</span></header>
+      <header><h3 data-pt="Asya">Ася</h3><span class="px" data-pt="vulgo Flush">она же Флеш</span></header>
       <ul class="facts">
-        <li class="fact hard"><div class="ic" aria-hidden="true"><span class="hand"><i style="--i:0">10<br>♠</i><i style="--i:1">J<br>♠</i><i style="--i:2">Q<br>♠</i><i style="--i:3">K<br>♠</i><i style="--i:4">A<br>♠</i></span></div><b>погоняло</b><p>Ася Флеш в узких кругах. Готов рискнуть? Расширим.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true">🧜‍♀️🌊</div><b>мейн</b><p>Топ 1 Нами WR. Кидаю бабл в свои страхи.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true">🇧🇷💸</div><b>золотая ручка</b><p>Один бразильский картель до сих пор должен. Счётчик тикает.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true">🕶️🤝</div><b>должность</b><p>Решит любые вопросы. Базару нет.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true">🍼🎤</div><b>статус</b><p>Мамасита. Ваших детей накормит, уложит и научит читать рэп.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true"><span class="hand"><i style="--i:0">10<br>♠</i><i style="--i:1">J<br>♠</i><i style="--i:2">Q<br>♠</i><i style="--i:3">K<br>♠</i><i style="--i:4">A<br>♠</i></span></div><b data-pt="apelido">погоняло</b><p data-pt="Asya Flush nos círculos fechados. Topa arriscar? A gente amplia.">Ася Флеш в узких кругах. Готов рискнуть? Расширим.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">🧜‍♀️🌊</div><b data-pt="main">мейн</b><p data-pt="Top 1 Nami no WR. Jogo a bolha nos meus medos.">Топ 1 Нами WR. Кидаю бабл в свои страхи.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">🇧🇷💸</div><b data-pt="mão de ouro">золотая ручка</b><p data-pt="Um cartel brasileiro ainda está devendo. Os juros estão correndo.">Один бразильский картель до сих пор должен. Счётчик тикает.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">🕶️🤝</div><b data-pt="cargo">должность</b><p data-pt="Resolve qualquer parada. Sem conversa.">Решит любые вопросы. Базару нет.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">🍼🎤</div><b data-pt="status">статус</b><p data-pt="Mamacita. Alimenta seus filhos, bota pra dormir e ensina a fazer rap.">Мамасита. Ваших детей накормит, уложит и научит читать рэп.</p></li>
       </ul>
     </div>
     <div class="pers">
-      <header><h3>Даша</h3><span class="px">она же Провизор</span></header>
+      <header><h3 data-pt="Dasha">Даша</h3><span class="px" data-pt="vulgo Farmacêutica">она же Провизор</span></header>
       <ul class="facts">
-        <li class="fact hard"><div class="ic" aria-hidden="true">🖥️🖱️</div><b>скилл</b><p>Опытный пользователь ПК. Умеет выключить и включить.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true"><svg viewBox="0 0 40 80"><g stroke="#0a0a0a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M15,17 C8,22 7,26 7,32 L7,70 Q7,76 13,76 L27,76 Q33,76 33,70 L33,32 C33,26 32,22 25,17Z" fill="#e3f6ff"/><path d="M7,34 L33,34 L33,70 Q33,76 27,76 L13,76 Q7,76 7,70Z" fill="#4fc3ff"/><rect x="7" y="44" width="26" height="15" fill="#a600ff"/><rect x="15" y="11" width="10" height="6" fill="#e3f6ff"/><rect x="13" y="3" width="14" height="8" rx="2" fill="#2f7bff"/><path d="M12,26 L12,38 M12,64 L12,70" stroke="#fff" stroke-width="2.5"/></g></svg>💧</div><b>топливо</b><p>Вода. Пьёт дофига, даже в дом приносит свои бутылки.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true">⚗️🧪</div><b>хобби</b><p>Домашняя лаборатория. Что в колбе, лучше не спрашивать.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true">💅🦅</div><b>оружие</b><p>Когти. Длинные. По клавиатуре попадает, как — загадка.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true">📝✍️</div><b>почерк</b><p>Накатает рецепт официально, без вопросов.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">🖥️🖱️</div><b data-pt="skill">скилл</b><p data-pt="Usuária avançada de PC. Sabe desligar e ligar de novo.">Опытный пользователь ПК. Умеет выключить и включить.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true"><svg viewBox="0 0 40 80"><g stroke="#0a0a0a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M15,17 C8,22 7,26 7,32 L7,70 Q7,76 13,76 L27,76 Q33,76 33,70 L33,32 C33,26 32,22 25,17Z" fill="#e3f6ff"/><path d="M7,34 L33,34 L33,70 Q33,76 27,76 L13,76 Q7,76 7,70Z" fill="#4fc3ff"/><rect x="7" y="44" width="26" height="15" fill="#a600ff"/><rect x="15" y="11" width="10" height="6" fill="#e3f6ff"/><rect x="13" y="3" width="14" height="8" rx="2" fill="#2f7bff"/><path d="M12,26 L12,38 M12,64 L12,70" stroke="#fff" stroke-width="2.5"/></g></svg>💧</div><b data-pt="combustível">топливо</b><p data-pt="Água. Bebe pra caramba, até traz as próprias garrafas pra casa.">Вода. Пьёт дофига, даже в дом приносит свои бутылки.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">⚗️🧪</div><b data-pt="hobby">хобби</b><p data-pt="Laboratório caseiro. Melhor não perguntar o que tem no frasco.">Домашняя лаборатория. Что в колбе, лучше не спрашивать.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">💅🦅</div><b data-pt="arma">оружие</b><p data-pt="Garras. Compridas. Acerta as teclas, e como é um mistério.">Когти. Длинные. По клавиатуре попадает, как — загадка.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">📝✍️</div><b data-pt="caligrafia">почерк</b><p data-pt="Faz a receita oficialmente, sem perguntas.">Накатает рецепт официально, без вопросов.</p></li>
       </ul>
     </div>
   </div>
 </section>
 
-<div class="ticker b" aria-hidden="true"><div>а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ </div></div>
+<div class="ticker b" aria-hidden="true"><div data-pt="e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ ">а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ </div></div>
 
 <style>
 .party{position:relative;overflow:hidden;padding:56px 0 0;background:var(--ink);animation:strobe 1.2s steps(1) infinite}
@@ -238,9 +240,9 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 </style>
 <section class="party on-black">
   <div class="wrap">
-    <p class="px">доп. услуга</p>
-    <h2>Организуем <em>пидиди пати</em></h2>
-    <p class="say">Вход по приглашениям. Дресс-код: чёрное. Красный стул занят, он тут главный.</p>
+    <p class="px" data-pt="serviço extra">доп. услуга</p>
+    <h2 data-pt="Organizamos &lt;em&gt;festa do P. Diddy&lt;/em&gt;">Организуем <em>пидиди пати</em></h2>
+    <p class="say" data-pt="Entrada só com convite. Dress code: preto. A cadeira vermelha está ocupada, é ela que manda aqui.">Вход по приглашениям. Дресс-код: чёрное. Красный стул занят, он тут главный.</p>
   </div>
   <div class="floor" aria-hidden="true">
     <span class="ball">🪩</span>
@@ -273,7 +275,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 </style>
 <section class="tat on-black">
   <div class="wrap">
-    <h2>Преисполнены в <em>татарской кухне</em></h2>
+    <h2 data-pt="Iluminadas na &lt;em&gt;cozinha tártara&lt;/em&gt;">Преисполнены в <em>татарской кухне</em></h2>
     <div class="orbit" aria-hidden="true">
       <div class="rays"></div>
       <i style="--a:0deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:45deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:90deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:135deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:180deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:225deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:270deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i><i style="--a:315deg"><svg viewBox="0 0 100 90"><use href="#ech"/></svg></i>
@@ -286,8 +288,8 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
         <path d="M36,42 L32,36 M50,37 L50,30 M64,42 L68,36" fill="none" stroke-width="2.5"/>
       </g></svg></div>
     </div>
-    <p class="px">эчпочмаки — это база</p>
-    <p class="say">Лепим сами. Три угла, истина одна.</p>
+    <p class="px" data-pt="echpochmak é a base">эчпочмаки — это база</p>
+    <p class="say" data-pt="A gente mesma faz. Três cantos, uma só verdade.">Лепим сами. Три угла, истина одна.</p>
   </div>
 </section>
 
@@ -304,10 +306,10 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 </style>
 <section class="slay on-acid">
   <div class="wrap">
-    <h2>Оцени наш вайб</h2>
-    <button id="slay" type="button">слей 💅</button>
-    <p class="px count">уровень слея: <output id="n">0</output></p>
-    <p class="px" style="color:var(--ink)">дотапай до 67</p>
+    <h2 data-pt="Avalie a nossa vibe">Оцени наш вайб</h2>
+    <button id="slay" type="button" data-pt="slay 💅">слей 💅</button>
+    <p class="px count"><span data-pt="nível de slay:">уровень слея:</span> <output id="n">0</output></p>
+    <p class="px" style="color:var(--ink)" data-pt="toque até chegar no 67">дотапай до 67</p>
   </div>
 </section>
 
@@ -321,9 +323,9 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 </style>
 <footer class="end">
   <div class="wrap">
-    <h2>Нужен дизайн? <em>Пиши нам</em></h2>
-    <p>Найди Дашу или Асю и скажи кодовое слово «имба». Дальше мы сами.</p>
-    <p class="px">даша и ася продакшн · сделано с вайбом</p>
+    <h2 data-pt="Precisa de design? &lt;em&gt;Fala com a gente&lt;/em&gt;">Нужен дизайн? <em>Пиши нам</em></h2>
+    <p data-pt="Encontre a Dasha ou a Asya e diga a palavra-código «brabo». O resto é com a gente.">Найди Дашу или Асю и скажи кодовое слово «имба». Дальше мы сами.</p>
+    <p class="px" data-pt="dasha e asya produções · feito com vibe">даша и ася продакшн · сделано с вайбом</p>
   </div>
 </footer>
 
@@ -352,7 +354,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
   <div class="cat"><img src="cat-67.gif" width="320" height="236" alt="Мем: рыжий кот машет лапой, сверху надпись 67676767"></div>
   <p class="hands" aria-hidden="true"><span>🫴</span><span>🫴</span></p>
   <p class="ss">six seveeeen</p>
-  <p class="px">тапни, чтобы закрыть</p>
+  <p class="px" data-pt="toque para fechar">тапни, чтобы закрыть</p>
 </div>
 
 <script>
@@ -369,8 +371,20 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
   var last=0;
   addEventListener('pointermove',function(e){var t=Date.now();if(t-last>70){last=t;pop(e.clientX,e.clientY,1)}},{passive:true});
 
+  var LB=document.getElementById('lang'),TR=document.querySelectorAll('[data-pt]'),lang='ru';
+  function mx(){return lang==='pt'?'67 — máximo':'67 — максимум'}
+  function setLang(l){lang=l;
+    TR.forEach(function(e){if(e.dataset.ru===undefined)e.dataset.ru=e.innerHTML;e.innerHTML=l==='pt'?e.dataset.pt:e.dataset.ru});
+    document.documentElement.lang=l;LB.querySelectorAll('button').forEach(function(x){var on=x.dataset.l===l;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
+    document.title=l==='pt'?'Dasha e Asya produções':'Даша и Ася продакшн';
+    var out=document.getElementById('n');if(out&&out.textContent.indexOf('67')===0)out.textContent=mx();
+    try{localStorage.setItem('da-lang',l)}catch(e){}}
+  LB.addEventListener('click',function(e){var x=e.target.closest('button');if(x&&x.dataset.l!==lang)setLang(x.dataset.l)});
+  var saved=null;try{saved=localStorage.getItem('da-lang')}catch(e){}
+  if(saved==='pt'||(!saved&&/^pt/i.test(navigator.language||'')))setLang('pt');
+
   var b=document.getElementById('slay'),o=document.getElementById('n'),n=0;
-  b.addEventListener('click',function(){if(n<67)n++;o.textContent=n===67?'67 — максимум':n;if(n===67)six7();
+  b.addEventListener('click',function(){if(n<67)n++;o.textContent=n===67?mx():n;if(n===67)six7();
     var r=b.getBoundingClientRect();pop(r.left+r.width/2,r.top+r.height/2,10)});
 
   var ov=document.getElementById('six7'),tm;
