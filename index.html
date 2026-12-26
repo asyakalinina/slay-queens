@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Даша и Ася продакшн</title>
-<meta name="claude:search" content="Одностраничный сайт-визитка дизайн-продакшна «Даша и Ася» в мемном зумерском неформальном стиле. Чёрный фон и кислотно-фиолетовый, нарисованные персонажи-стикеры основательниц, бегущие строки, блок «Лор персонажей» с шуточными фактами про Асю и Дашу, блок про пидиди пати, блок про татарскую кухню с хороводом эчпочмаков вокруг эчпочмака с всевидящим оком, прыгающий и танцующий красный стул и кнопка «слей» со счётчиком: на 67 нажатии на весь экран открывается мем 67 с рыжим котом. Есть переключатель языка: русский и португальский. Открывается по QR-коду с телефона.">
+<meta name="claude:search" content="Одностраничный сайт-визитка дизайн-продакшна «Даша и Ася» в мемном зумерском неформальном стиле. Чёрный фон и кислотно-фиолетовый, нарисованные персонажи-стикеры основательниц, бегущие строки, блок «Лор персонажей» с шуточными фактами про Асю и Дашу, блок про пидиди пати, блок про татарскую кухню с хороводом эчпочмаков и кнопкой «показать пруфы», которая открывает окно с фотографиями настоящих эчпочмаков, прыгающий и танцующий красный стул и кнопка «слей» со счётчиком: на 67 нажатии на весь экран открывается мем 67 с рыжим котом. Есть переключатель языка: русский и португальский. Открывается по QR-коду с телефона.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;800&family=Press+Start+2P&family=Rubik+Wet+Paint&family=Unbounded:wght@600;900&display=swap" rel="stylesheet">
 <style>
@@ -272,7 +272,8 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 .orbit .eye{animation-name:eyep}
 @keyframes eyep{0%,100%{transform:translate(-50%,-54%) scale(1)}50%{transform:translate(-50%,-54%) scale(1.07)}}
 .tat .say{max-width:26em;font-weight:600;font-size:clamp(18px,4.4vw,22px);color:var(--lilac)}
-.tat .px{background:var(--acid);padding:8px 12px;transform:rotate(-2deg)}
+.tat p.px{background:var(--acid);padding:8px 12px;transform:rotate(-2deg)}
+.proofbtn{margin-top:8px;background:var(--lilac);color:var(--ink);border:3px solid var(--acid);padding:13px 16px;box-shadow:5px 5px 0 var(--acid);font-size:12px;animation:pulse 1.6s ease-in-out infinite}
 </style>
 <section class="tat on-black">
   <div class="wrap">
@@ -291,6 +292,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
     </div>
     <p class="px" data-pt="echpochmak é a base">эчпочмаки — это база</p>
     <p class="say" data-pt="A gente mesma faz. Três cantos, uma só verdade.">Лепим сами. Три угла, истина одна.</p>
+    <button class="px proofbtn" id="proofbtn" type="button" data-pt="mostrar as provas 👀">показать пруфы 👀</button>
   </div>
 </section>
 
@@ -358,6 +360,32 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
   <p class="px" data-pt="toque para fechar">тапни, чтобы закрыть</p>
 </div>
 
+<style>
+.modal[hidden]{display:none}
+.modal{position:fixed;inset:0;z-index:90;background:rgba(10,10,10,.93);display:flex;align-items:center;justify-content:center;padding:14px}
+.modal .box{width:min(100%,600px);display:flex;flex-direction:column;gap:12px}
+.modal .top,.modal .nav{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.modal h3{margin:0;font-family:var(--display);font-weight:900;font-size:clamp(24px,7vw,38px);line-height:1;text-transform:uppercase;color:var(--neon)}
+.modal button{background:var(--acid);color:var(--white);border:3px solid var(--lilac);padding:11px 14px}
+.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border:3px solid var(--acid);box-shadow:6px 6px 0 var(--acid);background:#140a1c;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:center}
+.rail img{display:block;width:100%;height:min(62vh,520px);object-fit:contain}
+.modal .cnt{color:var(--lilac)}
+</style>
+<div class="modal" id="proofs" role="dialog" aria-modal="true" aria-labelledby="proofs-h" hidden>
+  <div class="box">
+    <div class="top"><h3 id="proofs-h" data-pt="Provas">Пруфы</h3><button class="px" id="proofs-x" type="button" data-pt="fechar ✕">закрыть ✕</button></div>
+    <div class="rail" id="rail" tabindex="0">
+      <figure><img src="proof0.jpg" width="1100" height="707" loading="lazy" alt="Тесто в руках с длинными чёрными ногтями"></figure>
+      <figure><img src="proof1.jpg" width="858" height="724" loading="lazy" alt="Эчпочмак в руке с длинными чёрными ногтями"></figure>
+      <figure><img src="proof3.jpg" width="664" height="374" loading="lazy" alt="Тарелка с эчпочмаками на столе"></figure>
+      <figure><img src="proof2.jpg" width="1100" height="993" loading="lazy" alt="Тарелка с пятью румяными эчпочмаками"></figure>
+    </div>
+    <div class="nav"><button class="px" id="proofs-p" type="button" aria-label="Предыдущее фото">←</button><span class="px cnt" id="proofs-c">1 / 4</span><button class="px" id="proofs-n" type="button" aria-label="Следующее фото">→</button></div>
+  </div>
+</div>
+
 <script>
 (function(){
   var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -397,6 +425,15 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
   ov.addEventListener('click',function(){ov.hidden=true});
   addEventListener('keydown',function(e){if(e.key==='Escape')ov.hidden=true});
 
+  var PM=document.getElementById('proofs'),RL=document.getElementById('rail'),PC=document.getElementById('proofs-c');
+  function pgo(d){RL.scrollBy({left:d*RL.clientWidth,behavior:calm?'auto':'smooth'})}
+  document.getElementById('proofbtn').addEventListener('click',function(){PM.hidden=false;RL.scrollLeft=0;PC.textContent='1 / '+RL.children.length});
+  document.getElementById('proofs-x').addEventListener('click',function(){PM.hidden=true});
+  document.getElementById('proofs-p').addEventListener('click',function(){pgo(-1)});
+  document.getElementById('proofs-n').addEventListener('click',function(){pgo(1)});
+  PM.addEventListener('click',function(e){if(e.target===PM)PM.hidden=true});
+  RL.addEventListener('scroll',function(){PC.textContent=(Math.round(RL.scrollLeft/RL.clientWidth)+1)+' / '+RL.children.length},{passive:true});
+  addEventListener('keydown',function(e){if(PM.hidden)return;if(e.key==='Escape')PM.hidden=true;if(e.key==='ArrowLeft')pgo(-1);if(e.key==='ArrowRight')pgo(1)});
 })();
 </script>
 </body>
