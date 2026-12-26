@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Даша и Ася продакшн</title>
-<meta name="claude:search" content="Одностраничный сайт-визитка дизайн-продакшна «Даша и Ася» в мемном зумерском неформальном стиле. Чёрный фон и кислотно-фиолетовый, нарисованные персонажи-стикеры основательниц, бегущие строки, блок «Лор персонажей» с шуточными фактами про Асю и Дашу, блок про пидиди пати, блок про татарскую кухню с хороводом эчпочмаков и кнопкой «показать пруфы», которая открывает окно с фотографиями настоящих эчпочмаков, прыгающий и танцующий красный стул и кнопка «слей» со счётчиком: на 67 нажатии на весь экран открывается мем 67 с рыжим котом. Есть переключатель языка: русский и португальский. Открывается по QR-коду с телефона.">
+<meta name="claude:search" content="Одностраничный сайт-визитка дизайн-продакшна «Даша и Ася» в мемном зумерском неформальном стиле. Чёрный фон и кислотно-фиолетовый, нарисованные персонажи-стикеры основательниц, бегущие строки, блок «Лор персонажей» с шуточными фактами про Асю и Дашу, блок про пидиди пати, блок «определим вашу роль в сицилийской мафии» с карточкой La Famiglia на пергаменте и кнопкой, которая случайно выдаёт роль в семье, блок про татарскую кухню с хороводом эчпочмаков и кнопкой «показать пруфы», которая открывает окно с фотографиями настоящих эчпочмаков, бурундук-бармен с шейкером и кнопка «слей» со счётчиком: на 67 нажатии на весь экран открывается мем 67 с рыжим котом. Есть переключатель языка: русский и португальский. Открывается по QR-коду с телефона.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;800&family=Press+Start+2P&family=Rubik+Wet+Paint&family=Unbounded:wght@600;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Golos+Text:wght@400;600;800&family=Press+Start+2P&family=Rubik+Wet+Paint&family=Unbounded:wght@600;900&display=swap" rel="stylesheet">
 <style>
-/* Один мир: неформальный мем-плакат. Чёрный и кислотно-фиолетовый, единственное красное пятно — стул.
+/* Один мир: неформальный мем-плакат. Чёрный и кислотно-фиолетовый, без красного.
    Раскладка: полосы чёрный/фиолетовый, стикеры под углом, жёсткие тени без размытия. */
 :root{
   color-scheme:dark;
@@ -46,14 +46,6 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
     <path d="M50,20 Q54,20 56,24 L80,68 Q82,74 76,74 L24,74 Q18,74 20,68 L44,24 Q46,20 50,20Z" fill="#f0c070" stroke="none"/>
     <path d="M50,12 L50,40 M12,81 L38,62 M88,81 L62,62" fill="none" stroke-width="3"/>
     <circle cx="50" cy="56" r="9" fill="#8a4f1c"/></g></symbol>
-  <symbol id="chair" viewBox="0 0 60 92">
-    <rect x="18" y="52" width="6" height="30" fill="#a80d0d"/><rect x="36" y="52" width="6" height="30" fill="#a80d0d"/>
-    <rect x="9" y="4" width="42" height="42" rx="6" fill="#ff1f1f" stroke="#5c0000" stroke-width="2.5"/>
-    <rect x="16" y="11" width="28" height="6" rx="3" fill="#ff6b6b"/>
-    <rect x="5" y="44" width="50" height="11" rx="4" fill="#e01010" stroke="#5c0000" stroke-width="2.5"/>
-    <rect x="8" y="55" width="7" height="34" rx="2" fill="#ff1f1f" stroke="#5c0000" stroke-width="2.5"/>
-    <rect x="45" y="55" width="7" height="34" rx="2" fill="#ff1f1f" stroke="#5c0000" stroke-width="2.5"/>
-  </symbol>
 </svg>
 
 <style>
@@ -100,7 +92,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
   <div class="wrap">
     <div class="lang" id="lang" role="group" aria-label="Язык / Idioma"><button type="button" class="px on" data-l="ru" aria-pressed="true">RU 🇷🇺</button><button type="button" class="px" data-l="pt" aria-pressed="false">PT 🇧🇷</button></div>
     <h1><span data-pt="Dasha">Даша</span><br><span>&amp;</span> <span data-pt="Asya">Ася</span></h1>
-    <p class="sub"><b data-pt="produções">продакшн</b><i data-pt="fazemos design ⛓️">делаем дизайн ⛓️</i></p>
+    <p class="sub"><b data-pt="produções">продакшн</b></p>
   </div>
 </header>
 
@@ -111,7 +103,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 .ticker.b div{animation-direction:reverse;animation-duration:30s}
 @keyframes run{to{transform:translateX(-50%)}}
 </style>
-<div class="ticker" aria-hidden="true"><div data-pt="slay ✦ brabo ✦ vibe ✦ é isso ✦ design ✦ festa do p. diddy ✦ cadeira vermelha ✦ dasha e asya ✦ slay ✦ brabo ✦ vibe ✦ é isso ✦ design ✦ festa do p. diddy ✦ cadeira vermelha ✦ dasha e asya ✦ slay ✦ brabo ✦ vibe ✦ é isso ✦ design ✦ festa do p. diddy ✦ cadeira vermelha ✦ dasha e asya ✦ slay ✦ brabo ✦ vibe ✦ é isso ✦ design ✦ festa do p. diddy ✦ cadeira vermelha ✦ dasha e asya ✦ ">слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ слей ✦ имба ✦ вайб ✦ база ✦ дизайн ✦ пидиди пати ✦ красный стул ✦ даша и ася ✦ </div></div>
+<div class="ticker" aria-hidden="true"><div data-pt="dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ dasha e asya ✦ slay queens ✦ ">даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ даша и ася ✦ slay queens ✦ </div></div>
 
 <style>
 .who{background:var(--acid);padding:52px 0 60px}
@@ -203,20 +195,20 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
       <header><h3 data-pt="Asya">Ася</h3><span class="px" data-pt="vulgo Flush">она же Флеш</span></header>
       <ul class="facts">
         <li class="fact hard"><div class="ic" aria-hidden="true"><span class="hand"><i style="--i:0">10<br>♠</i><i style="--i:1">J<br>♠</i><i style="--i:2">Q<br>♠</i><i style="--i:3">K<br>♠</i><i style="--i:4">A<br>♠</i></span></div><b data-pt="apelido">погоняло</b><p data-pt="Asya Flush nos círculos fechados. Topa arriscar? A gente amplia.">Ася Флеш в узких кругах. Готов рискнуть? Расширим.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true">🧜‍♀️🌊</div><b data-pt="main">мейн</b><p data-pt="Top 1 Nami no WR. Jogo a bolha nos meus medos.">Топ 1 Нами WR. Кидаю бабл в свои страхи.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">🧜‍♀️🌊</div><b data-pt="main">мейн</b><p data-pt="Top 1 Nami do Wild Rift. Jogo a bolha nos meus medos.">Топ 1 Нами Вайлд Рифта. Кидаю бабл в свои страхи.</p></li>
         <li class="fact hard"><div class="ic" aria-hidden="true">🇧🇷💸</div><b data-pt="mão de ouro">золотая ручка</b><p data-pt="Um cartel brasileiro ainda está devendo. Os juros estão correndo.">Один бразильский картель до сих пор должен. Счётчик тикает.</p></li>
         <li class="fact hard"><div class="ic" aria-hidden="true">🕶️🤝</div><b data-pt="cargo">должность</b><p data-pt="Resolve qualquer parada. Sem conversa.">Решит любые вопросы. Базару нет.</p></li>
         <li class="fact hard"><div class="ic" aria-hidden="true">🍼🎤</div><b data-pt="status">статус</b><p data-pt="Mamacita. Alimenta seus filhos, bota pra dormir e ensina a fazer rap.">Мамасита. Ваших детей накормит, уложит и научит читать рэп.</p></li>
       </ul>
     </div>
     <div class="pers">
-      <header><h3 data-pt="Dasha">Даша</h3><span class="px" data-pt="vulgo Farmacêutica">она же Провизор</span></header>
+      <header><h3 data-pt="Dasha">Даша</h3><span class="px" data-pt="vulgo Dashish Hashish">она же Дашиш Гашиш</span></header>
       <ul class="facts">
         <li class="fact hard"><div class="ic" aria-hidden="true">🖥️🖱️</div><b data-pt="skill">скилл</b><p data-pt="Usuária avançada de PC. Sabe desligar e ligar de novo.">Опытный пользователь ПК. Умеет выключить и включить.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true"><svg viewBox="0 0 40 80"><g stroke="#0a0a0a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M15,17 C8,22 7,26 7,32 L7,70 Q7,76 13,76 L27,76 Q33,76 33,70 L33,32 C33,26 32,22 25,17Z" fill="#e3f6ff"/><path d="M7,34 L33,34 L33,70 Q33,76 27,76 L13,76 Q7,76 7,70Z" fill="#4fc3ff"/><rect x="7" y="44" width="26" height="15" fill="#a600ff"/><rect x="15" y="11" width="10" height="6" fill="#e3f6ff"/><rect x="13" y="3" width="14" height="8" rx="2" fill="#2f7bff"/><path d="M12,26 L12,38 M12,64 L12,70" stroke="#fff" stroke-width="2.5"/></g></svg>💧</div><b data-pt="combustível">топливо</b><p data-pt="Água. Bebe pra caramba, até traz as próprias garrafas pra casa.">Вода. Пьёт дофига, даже в дом приносит свои бутылки.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true"><svg viewBox="0 0 40 80"><g stroke="#0a0a0a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M15,17 C8,22 7,26 7,32 L7,70 Q7,76 13,76 L27,76 Q33,76 33,70 L33,32 C33,26 32,22 25,17Z" fill="#e3f6ff"/><path d="M7,34 L33,34 L33,70 Q33,76 27,76 L13,76 Q7,76 7,70Z" fill="#4fc3ff"/><rect x="7" y="44" width="26" height="15" fill="#a600ff"/><rect x="15" y="11" width="10" height="6" fill="#e3f6ff"/><rect x="13" y="3" width="14" height="8" rx="2" fill="#2f7bff"/><path d="M12,26 L12,38 M12,64 L12,70" stroke="#fff" stroke-width="2.5"/></g></svg>💧</div><b data-pt="combustível">топливо</b><p data-pt="Água. Bebe pra caramba, até leva as próprias garrafas pra casa dos outros.">Вода. Пьёт дофига, даже в чужой дом приносит свои бутылки.</p></li>
         <li class="fact hard"><div class="ic" aria-hidden="true">⚗️🧪</div><b data-pt="hobby">хобби</b><p data-pt="Laboratório caseiro. Melhor não perguntar o que tem no frasco.">Домашняя лаборатория. Что в колбе, лучше не спрашивать.</p></li>
         <li class="fact hard"><div class="ic" aria-hidden="true">💅🦅</div><b data-pt="arma">оружие</b><p data-pt="Garras. Compridas. Acerta as teclas, e como é um mistério.">Когти. Длинные. По клавиатуре попадает, как — загадка.</p></li>
-        <li class="fact hard"><div class="ic" aria-hidden="true">📝✍️</div><b data-pt="caligrafia">почерк</b><p data-pt="Faz a receita oficialmente, sem perguntas.">Накатает рецепт официально, без вопросов.</p></li>
+        <li class="fact hard"><div class="ic" aria-hidden="true">📝✍️</div><b data-pt="caligrafia">почерк</b><p data-pt="Faz a receita, dá o diagnóstico.">Накатает рецепт, поставит диагноз.</p></li>
       </ul>
     </div>
   </div>
@@ -225,30 +217,81 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 <div class="ticker b" aria-hidden="true"><div data-pt="e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ e ainda ✦ organizamos ✦ festa do p. diddy ✦ ">а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ а ещё ✦ организуем ✦ пидиди пати ✦ </div></div>
 
 <style>
-.party{position:relative;overflow:hidden;padding:56px 0 0;background:var(--ink);animation:strobe 1.2s steps(1) infinite}
+.party{position:relative;overflow:hidden;padding:56px 0 64px;background:var(--ink);animation:strobe 1.2s steps(1) infinite}
 @keyframes strobe{0%{background:#0a0a0a}50%{background:#1c0330}}
 .party .wrap{display:flex;flex-direction:column;gap:16px;align-items:flex-start;position:relative;z-index:1}
 .party .px{background:var(--acid);padding:8px 12px;transform:rotate(-2deg)}
-.party h2{font-size:clamp(34px,10vw,92px);line-height:.95;color:var(--white);text-shadow:4px 4px 0 var(--acid),8px 8px 0 var(--deep)}
+.party h2{font-size:clamp(28px,8.4vw,80px);line-height:.95;color:var(--white);text-shadow:4px 4px 0 var(--acid),8px 8px 0 var(--deep)}
 .party h2 em{font-family:var(--paint);font-style:normal;font-weight:400;color:var(--neon);text-transform:none;display:inline-block;animation:wob 1.2s ease-in-out infinite}
 .party .say{max-width:28em;font-weight:600;font-size:clamp(18px,4.4vw,22px);color:var(--lilac)}
-.floor{display:flex;justify-content:center;align-items:flex-end;gap:clamp(16px,7vw,70px);margin-top:26px;padding:0 18px;border-bottom:10px solid var(--acid)}
-.ball{font-size:clamp(46px,12vw,80px);line-height:1;align-self:flex-start;animation:swing 2s ease-in-out infinite;transform-origin:50% -40px}
+.perks{list-style:none;margin:10px 0 0;padding:0 4px;width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:26px 0}
+.perks li{flex:0 0 33.3%;display:flex;justify-content:center;min-width:0}
+.perks .ic{font-size:clamp(46px,14vw,78px);line-height:1.15;animation:bop 1.5s ease-in-out infinite;filter:drop-shadow(0 0 14px rgba(166,0,255,.7))}
+.perks li:nth-child(1){transform:rotate(-12deg) translateY(6px)}.perks li:nth-child(2){transform:rotate(8deg) translateY(-8px)}.perks li:nth-child(3){transform:rotate(-5deg) translateY(10px)}
+.perks li:nth-child(4){transform:rotate(10deg) translateY(-4px)}.perks li:nth-child(5){transform:rotate(-8deg) translateY(8px)}.perks li:nth-child(6){transform:rotate(6deg) translateY(-6px)}
+.perks li:nth-child(2n) .ic{animation-delay:-.5s}.perks li:nth-child(3n) .ic{animation-delay:-1s}
+@media (min-width:760px){.perks li{flex-basis:16.6%}}
+.floor{display:flex;justify-content:center;align-items:flex-end;gap:clamp(6px,2vw,40px);margin-top:64px;padding:0 6px;border-bottom:10px solid var(--acid)}
+.ball{flex:none;font-size:clamp(34px,10vw,80px);line-height:1;align-self:flex-start;animation:swing 2s ease-in-out infinite;transform-origin:50% -40px}
 @keyframes swing{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
-.dance{width:clamp(96px,28vw,170px);aspect-ratio:60/92;transform-origin:50% 100%;animation:dance .7s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(255,31,31,.7))}
+.spk{flex:none;width:clamp(44px,13vw,96px);filter:drop-shadow(0 0 12px rgba(166,0,255,.8));animation:bob2 .5s ease-in-out infinite}
+.spk:last-child{animation-delay:-.25s}
+.spk svg{display:block;width:100%;height:auto}
+.spk .cone{transform-box:fill-box;transform-origin:center;animation:boom .35s ease-in-out infinite}
+.barman{flex:none;width:clamp(120px,34vw,210px);aspect-ratio:150/176;transform-origin:50% 100%;animation:bob2 1s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(166,0,255,.75))}
+.barman svg{display:block;width:100%;height:100%;overflow:visible}
+.barman .btl{transform-box:fill-box;transform-origin:50% 100%;animation:bob2 1.2s ease-in-out infinite reverse}
+.barman .shk{transform-box:fill-box;transform-origin:10% 95%;animation:shake2 .28s ease-in-out infinite}
+@keyframes bob2{50%{transform:translateY(-5px) rotate(-2deg)}}
+@keyframes shake2{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(11deg)}}
+.dance{width:clamp(104px,30vw,170px);aspect-ratio:80/112;transform-origin:50% 100%;animation:dance .7s ease-in-out infinite;filter:drop-shadow(0 0 24px rgba(166,0,255,.9))}
+.dance .cone{transform-box:fill-box;transform-origin:center;animation:boom .35s ease-in-out infinite}
+@keyframes boom{50%{transform:scale(1.22)}}
 .dance svg{width:100%;height:100%;display:block}
 @keyframes dance{0%,100%{transform:rotate(-9deg) translateY(0) scaleY(1)}25%{transform:rotate(0) translateY(-18px) scaleY(1.06)}50%{transform:rotate(9deg) translateY(0) scaleY(.94)}75%{transform:rotate(0) translateY(-10px) scaleY(1.04)}}
 </style>
 <section class="party on-black">
   <div class="wrap">
     <p class="px" data-pt="serviço extra">доп. услуга</p>
-    <h2 data-pt="Organizamos &lt;em&gt;festa do P. Diddy&lt;/em&gt;">Организуем <em>пидиди пати</em></h2>
-    <p class="say" data-pt="Entrada só com convite. Dress code: preto. A cadeira vermelha está ocupada, é ela que manda aqui.">Вход по приглашениям. Дресс-код: чёрное. Красный стул занят, он тут главный.</p>
+    <h2 data-pt="Fazemos rolês melhores que a &lt;em&gt;festa do P. Diddy&lt;/em&gt;">Делаем тусы лучше, чем <em>пидиди пати</em></h2>
+    <p class="say" data-pt="Catering, pôquer, som, brigas, shots da casa do Burunduchok e um flex insano.">Кейтеринг, покер, музон, драки, фирменные шоты от Бурундучка и улётный флекс.</p>
   </div>
   <div class="floor" aria-hidden="true">
+    <div class="spk"><svg viewBox="0 0 80 112"><g stroke="#e6c7ff" stroke-width="3" stroke-linejoin="round"><rect x="6" y="4" width="68" height="104" rx="10" fill="#17131c" stroke="#a600ff" stroke-width="4"/><circle cx="40" cy="28" r="11" fill="#0a0a0a"/><circle class="cone" cx="40" cy="28" r="5" fill="#a600ff" stroke="none"/><circle cx="40" cy="72" r="25" fill="#0a0a0a"/><circle class="cone" cx="40" cy="72" r="16" fill="#3d0066"/><circle class="cone" cx="40" cy="72" r="7" fill="#cf8bff" stroke="none"/></g></svg></div>
     <span class="ball">🪩</span>
-    <div class="dance"><svg><use href="#chair"/></svg></div>
+    <div class="barman"><svg viewBox="0 0 150 176"><g stroke="#2a1608" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M92,156 C134,158 146,118 132,88 C124,72 106,80 112,96 C120,116 108,132 90,134Z" fill="#b9773d"/>
+<path d="M118,96 C128,116 118,140 98,146" fill="none" stroke="#5a3214" stroke-width="5"/>
+<ellipse cx="50" cy="168" rx="13" ry="6" fill="#b9773d"/><ellipse cx="88" cy="168" rx="13" ry="6" fill="#b9773d"/>
+<path d="M38,112 Q40,96 69,96 Q98,96 100,112 L103,152 Q103,164 90,164 L48,164 Q35,164 35,152Z" fill="#34303f"/>
+<path d="M36,153 L102,153" stroke="#1c1924" stroke-width="3"/>
+<path d="M50,138 Q69,131 88,138 L90,153 L48,153Z" fill="#2a2633" stroke="#1c1924" stroke-width="2.5"/>
+<path d="M42,114 Q22,112 22,96" fill="none" stroke-width="17"/><path d="M42,114 Q22,112 22,96" fill="none" stroke="#34303f" stroke-width="11"/>
+<g class="btl"><rect x="17" y="34" width="10" height="16" fill="#234a25"/><rect x="15.5" y="28" width="13" height="8" rx="2" fill="#c9a24a"/>
+<path d="M17,50 Q9,53 9,60 L9,90 Q9,94 13,94 L31,94 Q35,94 35,90 L35,60 Q35,53 27,50Z" fill="#234a25"/>
+<rect x="11" y="64" width="22" height="18" rx="2" fill="#e8892b" stroke-width="2.5"/><circle cx="22" cy="73" r="4.5" fill="#f4e2c4" stroke-width="2"/>
+<path d="M13,58 L13,62" stroke="#6fae72" stroke-width="2.5"/></g>
+<circle cx="22" cy="95" r="8" fill="#b9773d"/>
+<circle cx="40" cy="34" r="11" fill="#b9773d"/><circle cx="98" cy="34" r="11" fill="#b9773d"/>
+<circle cx="40" cy="35" r="5" fill="#f2a7b8" stroke="none"/><circle cx="98" cy="35" r="5" fill="#f2a7b8" stroke="none"/>
+<ellipse cx="69" cy="62" rx="37" ry="33" fill="#b9773d"/>
+<ellipse cx="69" cy="73" rx="27" ry="19" fill="#f4e2c4" stroke="none"/>
+<path d="M69,30 L69,47 M55,33 Q57,43 60,49 M83,33 Q81,43 78,49" fill="none" stroke="#5a3214" stroke-width="5"/>
+<circle cx="55" cy="60" r="5.5" fill="#17100a" stroke="none"/><circle cx="83" cy="60" r="5.5" fill="#17100a" stroke="none"/>
+<circle cx="57" cy="58" r="2" fill="#fff" stroke="none"/><circle cx="85" cy="58" r="2" fill="#fff" stroke="none"/>
+<rect x="43" y="49" width="23" height="21" rx="6" fill="rgba(255,255,255,.22)" stroke="#0a0a0a" stroke-width="3.5"/><rect x="72" y="49" width="23" height="21" rx="6" fill="rgba(255,255,255,.22)" stroke="#0a0a0a" stroke-width="3.5"/>
+<path d="M66,58 L72,58 M43,57 L34,53 M95,57 L104,53" fill="none" stroke="#0a0a0a" stroke-width="3.5"/>
+<path d="M47,54 l5,-2 M76,54 l5,-2" stroke="#fff" stroke-width="2"/>
+<ellipse cx="69" cy="70" rx="4.5" ry="3.2" fill="#5a3214" stroke="none"/>
+<path d="M69,73 Q63,81 56,76 M69,73 Q75,81 82,76" fill="none" stroke-width="2.5"/>
+<rect x="65" y="77" width="8" height="7" rx="1.5" fill="#fff" stroke-width="2"/>
+<path d="M42,96 Q69,112 96,96 Q101,104 98,110 Q69,126 40,110 Q37,104 42,96Z" fill="#423d50"/><path d="M62,116 L60,134 M76,116 L78,134" stroke="#e6c7ff" stroke-width="2.5"/><circle cx="60" cy="135" r="2" fill="#e6c7ff" stroke="none"/><circle cx="78" cy="135" r="2" fill="#e6c7ff" stroke="none"/>
+<g class="shk"><path d="M98,114 Q118,104 120,86" fill="none" stroke-width="17"/><path d="M98,114 Q118,104 120,86" fill="none" stroke="#34303f" stroke-width="11"/>
+<g transform="rotate(18 124 62)"><path d="M112,50 L136,50 L132,88 L116,88Z" fill="#d9dbe4"/><path d="M114,40 L134,40 L136,50 L112,50Z" fill="#b8bcc9"/><rect x="119" y="32" width="10" height="8" rx="2" fill="#d9dbe4"/><path d="M118,58 L119,82" stroke="#fff" stroke-width="3"/></g>
+<circle cx="121" cy="84" r="8" fill="#b9773d"/></g>
+</g></svg></div>
     <span class="ball" style="animation-delay:-1s">🪩</span>
+    <div class="spk"><svg viewBox="0 0 80 112"><g stroke="#e6c7ff" stroke-width="3" stroke-linejoin="round"><rect x="6" y="4" width="68" height="104" rx="10" fill="#17131c" stroke="#a600ff" stroke-width="4"/><circle cx="40" cy="28" r="11" fill="#0a0a0a"/><circle class="cone" cx="40" cy="28" r="5" fill="#a600ff" stroke="none"/><circle cx="40" cy="72" r="25" fill="#0a0a0a"/><circle class="cone" cx="40" cy="72" r="16" fill="#3d0066"/><circle class="cone" cx="40" cy="72" r="7" fill="#cf8bff" stroke="none"/></g></svg></div>
   </div>
 </section>
 
@@ -273,7 +316,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 @keyframes eyep{0%,100%{transform:translate(-50%,-54%) scale(1)}50%{transform:translate(-50%,-54%) scale(1.07)}}
 .tat .say{max-width:26em;font-weight:600;font-size:clamp(18px,4.4vw,22px);color:var(--lilac)}
 .tat p.px{background:var(--acid);padding:8px 12px;transform:rotate(-2deg)}
-.proofbtn{margin-top:8px;background:var(--lilac);color:var(--ink);border:3px solid var(--acid);padding:13px 16px;box-shadow:5px 5px 0 var(--acid);font-size:12px;animation:pulse 1.6s ease-in-out infinite}
+.proofbtn{margin-top:8px;background:var(--lilac);color:var(--ink);border:3px solid var(--acid);padding:17px 21px;box-shadow:6px 6px 0 var(--acid);font-size:clamp(12px,3.6vw,16px);line-height:1.4;border-width:3px;max-width:100%;animation:pulse 1.6s ease-in-out infinite}
 </style>
 <section class="tat on-black">
   <div class="wrap">
@@ -293,6 +336,68 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
     <p class="px" data-pt="echpochmak é a base">эчпочмаки — это база</p>
     <p class="say" data-pt="A gente mesma faz. Três cantos, uma só verdade.">Лепим сами. Три угла, истина одна.</p>
     <button class="px proofbtn" id="proofbtn" type="button" data-pt="mostrar as provas 👀">показать пруфы 👀</button>
+  </div>
+</section>
+
+<style>
+.fam{background:var(--ink);padding:56px 0 64px;border-top:3px solid var(--acid)}
+.fam .wrap{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.fam .tagp{background:var(--acid);padding:8px 12px;transform:rotate(-2deg)}
+.fam h2{font-size:clamp(28px,8.2vw,60px);line-height:1.04;text-shadow:4px 4px 0 var(--acid)}
+.fam h2 em{font-family:var(--paint);font-style:normal;font-weight:400;color:#e7d2a3;text-transform:none}
+.fam .say{max-width:30em;font-weight:600;font-size:clamp(17px,4.2vw,21px);color:var(--lilac)}
+.board{position:relative;align-self:center;width:76%;max-width:400px;margin-top:14px;padding:13px 7px 15px;color:#2a1c11;
+  background:radial-gradient(ellipse 120% 80% at 50% 0,#fbf4e2,#ecdcb8);border:3px solid #9c6f22;box-shadow:8px 8px 0 var(--acid);transform:rotate(-1.5deg)}
+.board::before,.board::after{content:"";position:absolute;top:6px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0696d,#b3262b 55%,#5e0c10);box-shadow:0 2px 3px rgba(0,0,0,.4)}
+.board::before{left:9px}.board::after{right:9px}
+.ban{width:max-content;max-width:100%;margin:0 auto 9px;padding:1px 14px 5px;font-family:"Marck Script",cursive;font-size:clamp(21px,6.2vw,34px);line-height:1.05;
+  background:linear-gradient(#f0deb2,#dcc48e);border:1.5px solid #9c6f22;border-radius:5px;box-shadow:0 3px 6px rgba(70,45,15,.25)}
+.frow{display:grid;grid-template-columns:repeat(6,1fr)}
+.frow.r1 .mem{grid-column:3/5}.frow.r2 .mem:nth-child(1){grid-column:2/4}.frow.r2 .mem:nth-child(2){grid-column:4/6}.frow.r3 .mem{grid-column:span 2}
+.mem{position:relative;min-width:0;padding:0 3px;text-align:center}
+.mem .ph{width:62%;margin:0 auto;aspect-ratio:4/5;border:1.5px solid #5a452a;background:radial-gradient(circle at 50% 36%,#efe0bd,#b89e72);box-shadow:0 4px 8px rgba(70,45,15,.3)}
+.mem .ph svg{display:block;width:100%;height:100%}
+.mem .stk{position:absolute;top:-9px;left:8%;z-index:1;font-size:clamp(14px,4vw,22px);line-height:1;animation:bop 1.7s ease-in-out infinite}
+.mem:nth-child(2n) .stk{left:auto;right:8%;animation-delay:-.8s}
+.mem .pl{position:relative;margin-top:-5px;padding:2px 2px 4px;background:linear-gradient(#f0deb2,#dcc48e);border:1.5px solid #9c6f22;border-radius:3px}
+.mem .pl i{display:block;font-family:"Marck Script",cursive;font-style:normal;font-size:clamp(11.5px,3.3vw,17px);line-height:1.05}
+.mem .pl b{display:block;font-size:clamp(8px,2.25vw,11.5px);line-height:1.15;overflow-wrap:anywhere}
+.mem{transition:transform .12s}
+.mem.hit{transform:scale(1.1);z-index:2}
+.mem.hit .ph{box-shadow:0 0 0 3px #b3262b,0 0 16px 4px rgba(179,38,43,.85)}
+.mem.hit .pl{border-color:#b3262b;box-shadow:0 0 0 1.5px #b3262b}
+.thr{display:block;width:100%;height:17px}
+.thr path{fill:none;stroke:#b3262b;stroke-width:2.2;vector-effect:non-scaling-stroke;stroke-linecap:round;animation:thr 1.6s ease-in-out infinite}
+.thr.t2 path{animation-delay:.6s}
+@keyframes thr{50%{stroke-opacity:.45}}
+.board{width:82%;max-width:380px;padding:14px 10px 14px}
+.idc{display:grid;grid-template-columns:36% 1fr;gap:14px;align-items:center;padding:6px 8px 0}
+.idc .mem{padding:0}.idc .mem .ph{width:100%}
+.idc .mem .stk{top:-12px;left:-8px;font-size:clamp(26px,7.6vw,38px)}
+.idt{position:relative;min-width:0;text-align:left;padding-bottom:34px}
+.idt .lbl{display:block;font-family:"Marck Script",cursive;font-style:normal;font-size:16px;line-height:1;color:#75603f}
+.idt b{display:block;font-family:"Marck Script",cursive;font-weight:400;font-size:clamp(27px,8.2vw,42px);line-height:1.08;overflow-wrap:anywhere}
+.stamp2{position:absolute;left:0;bottom:0;padding:3px 9px;border:3px double #b3262b;color:#b3262b;font-weight:800;font-size:12px;letter-spacing:.2em;text-transform:uppercase;transform:rotate(-7deg);animation:stampin .35s ease-out}
+.stamp2[hidden]{display:none}
+@keyframes stampin{from{transform:rotate(-7deg) scale(2.2);opacity:0}}
+.vtext{margin:14px 6px 0;padding-top:10px;border-top:1.5px dashed #9c6f22;min-height:3.5em;text-align:center;font-weight:700;font-size:clamp(14px,3.9vw,17px);line-height:1.3}
+.whoami{align-self:center;max-width:100%;margin-top:18px;background:var(--lilac);color:var(--ink);border:3px solid var(--acid);padding:15px 18px;box-shadow:5px 5px 0 var(--acid);font-size:clamp(11px,3.3vw,14px);line-height:1.4}
+.verdict{align-self:center;min-height:2.9em;text-align:center;font-weight:800;font-size:clamp(18px,4.6vw,24px);line-height:1.25;color:#e7d2a3;max-width:22em}
+</style>
+<section class="fam on-black">
+  <div class="wrap">
+    <p class="px tagp" data-pt="serviço corporativo">корпоративная услуга</p>
+    <h2 data-pt="Definimos o seu papel &lt;em&gt;na máfia siciliana&lt;/em&gt;">Определим вашу роль <em>в сицилийской мафии</em></h2>
+    <p class="say" data-pt="Aperta o botão: a família já decidiu tudo sobre você.">Жми кнопку: семья уже всё про тебя решила.</p>
+    <div class="board">
+      <p class="ban">La Famiglia</p>
+      <div class="idc">
+        <div class="mem"><div class="ph"><svg viewBox="0 0 40 50"><path d="M3,50 Q3,35 20,33 Q37,35 37,50Z" fill="#3a2a1a"/><circle cx="20" cy="23" r="8.5" fill="#5a452e"/><ellipse cx="20" cy="16" rx="14" ry="3.2" fill="#2a1c11"/><rect x="11.5" y="6" width="17" height="10" rx="3.5" fill="#2a1c11"/><rect x="11.5" y="12.2" width="17" height="2.2" fill="#b3262b"/></svg></div></div>
+        <div class="idt"><i class="lbl">ruolo</i><b id="rrole">? ? ?</b><span class="stamp2" id="rstamp" hidden>approvato</span></div>
+      </div>
+      <p class="vtext" id="verdict" aria-live="polite"></p>
+    </div>
+    <button class="px whoami" id="whoami" type="button" data-pt="descobrir meu papel 🕴️">определить мою роль 🕴️</button>
   </div>
 </section>
 
@@ -319,15 +424,15 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 <style>
 .end{background:var(--ink);padding:52px 0 64px}
 .end .wrap{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
-.end h2{font-size:clamp(30px,8.5vw,68px);line-height:1}
+.end h2{font-size:clamp(26px,7.4vw,60px);line-height:1}
 .end h2 em{font-family:var(--paint);font-style:normal;font-weight:400;color:var(--acid);text-transform:none;text-shadow:0 0 18px rgba(166,0,255,.8)}
 .end p{max-width:30em;font-size:clamp(18px,4.4vw,22px)}
 .end .px{color:var(--neon)}
 </style>
 <footer class="end">
   <div class="wrap">
-    <h2 data-pt="Precisa de design? &lt;em&gt;Fala com a gente&lt;/em&gt;">Нужен дизайн? <em>Пиши нам</em></h2>
-    <p data-pt="Encontre a Dasha ou a Asya e diga a palavra-código «brabo». O resto é com a gente.">Найди Дашу или Асю и скажи кодовое слово «имба». Дальше мы сами.</p>
+    <h2 data-pt="Não sabe o que quer? &lt;em&gt;A gente também não&lt;/em&gt;">Не знаешь, чего хочешь? <em>Мы тоже</em></h2>
+    <p data-pt="Chama a gente. A gente chega com a própria água e a própria vodca.">Зови нас. Мы приходим со своей водой и водкой.</p>
     <p class="px" data-pt="dasha e asya produções · feito com vibe">даша и ася продакшн · сделано с вайбом</p>
   </div>
 </footer>
@@ -378,7 +483,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
     <div class="top"><h3 id="proofs-h" data-pt="Provas">Пруфы</h3><button class="px" id="proofs-x" type="button" data-pt="fechar ✕">закрыть ✕</button></div>
     <div class="rail" id="rail" tabindex="0">
       <figure><img src="proof0.jpg" width="1100" height="707" loading="lazy" alt="Тесто в руках с длинными чёрными ногтями"></figure>
-      <figure><img src="proof1.jpg" width="858" height="724" loading="lazy" alt="Эчпочмак в руке с длинными чёрными ногтями"></figure>
+      <figure><img src="proof1.jpg" width="958" height="724" loading="lazy" alt="Эчпочмак в руке с длинными чёрными ногтями"></figure>
       <figure><img src="proof3.jpg" width="664" height="374" loading="lazy" alt="Тарелка с эчпочмаками на столе"></figure>
       <figure><img src="proof2.jpg" width="1100" height="993" loading="lazy" alt="Тарелка с пятью румяными эчпочмаками"></figure>
     </div>
@@ -389,7 +494,7 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
 <script>
 (function(){
   var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  var EM=['✨','💜','🖤','⛓️','🦇','🪑','😈','🔮'];
+  var EM=['✨','💜','🖤','⛓️','🦇','🪩','😈','🔮'];
   function pop(x,y,n){
     if(calm)return;
     for(var i=0;i<n;i++){var s=document.createElement('span');s.className='fx';s.textContent=EM[Math.random()*EM.length|0];
@@ -434,6 +539,21 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
   PM.addEventListener('click',function(e){if(e.target===PM)PM.hidden=true});
   RL.addEventListener('scroll',function(){PC.textContent=(Math.round(RL.scrollLeft/RL.clientWidth)+1)+' / '+RL.children.length},{passive:true});
   addEventListener('keydown',function(e){if(PM.hidden)return;if(e.key==='Escape')PM.hidden=true;if(e.key==='ArrowLeft')pgo(-1);if(e.key==='ArrowRight')pgo(1)});
+  var VD=document.getElementById('verdict'),RR=document.getElementById('rrole'),RT=document.getElementById('rstamp'),vi=-1,spin=null,
+    RN=['Don','Consigliere','Capo','Soldato','Soldato'],VR={
+    ru:['Ничего не делаешь, но все боятся.','Все слушают, никто не доплачивает.','Отвечаешь за всё, не решаешь ничего.','Работаешь за идею и печеньки.','Носишь кофе, зато знаешь все секреты.'],
+    pt:['Não faz nada, mas todo mundo tem medo.','Todos ouvem, ninguém paga a mais.','Responde por tudo, não decide nada.','Trabalha pela causa e por biscoito.','Traz o café, mas sabe todos os segredos.']};
+  function vshow(){var p=lang==='pt';
+    if(vi<0){VD.textContent=p?'Papel ainda não definido. A família está de olho.':'Роль пока не определена. Семья присматривается.';return}
+    RR.textContent=RN[vi];VD.textContent=VR[p?'pt':'ru'][vi]}
+  vshow();
+  document.getElementById('whoami').addEventListener('click',function(e){
+    if(spin)return;var k;do{k=Math.random()*5|0}while(k===vi);var btn=e.currentTarget,n=0;RT.hidden=true;
+    function done(){vi=k;vshow();RT.hidden=false;var r=btn.getBoundingClientRect();pop(r.left+r.width/2,r.top,6)}
+    if(calm){done();return}
+    VD.textContent='…';
+    spin=setInterval(function(){RR.textContent=RN[n%4];n++;if(n>14){clearInterval(spin);spin=null;done()}},100)});
+  LB.addEventListener('click',function(){if(!spin)vshow()});
 })();
 </script>
 </body>
