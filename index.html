@@ -541,8 +541,8 @@ button:focus-visible{outline:4px solid var(--white);outline-offset:3px}
   addEventListener('keydown',function(e){if(PM.hidden)return;if(e.key==='Escape')PM.hidden=true;if(e.key==='ArrowLeft')pgo(-1);if(e.key==='ArrowRight')pgo(1)});
   var VD=document.getElementById('verdict'),RR=document.getElementById('rrole'),RT=document.getElementById('rstamp'),vi=-1,spin=null,
     RN=['Don','Consigliere','Capo','Soldato','La Tesoriera'],VR={
-    ru:['Рождён командовать. Обучен не объяснять.','Правая рука дона. Без тебя прод не встанет.','Капо вайбкодинга. Район держит на промптах.','Работаешь за идею и печеньки.','У всех кэш в браузере. У неё в сейфе.'],
-    pt:['Nasceu pra mandar. Treinado pra não explicar.','Braço direito do don. Sem você a produção não sobe.','Capo do vibe coding. Segura o bairro na base do prompt.','Trabalha pela causa e por biscoito.','Todo mundo tem cache no navegador. Ela tem cash no cofre.']};
+    ru:['Рождён командовать. Обучен не объяснять.','Правая рука дона. Без тебя прод не встанет.','Капо вайбкодинга. Район держит на промптах.','Работаешь за идею и печеньки.','У всех кэш в браузере. У тебя в сейфе.'],
+    pt:['Nasceu pra mandar. Treinado pra não explicar.','Braço direito do don. Sem você a produção não sobe.','Capo do vibe coding. Segura o bairro na base do prompt.','Trabalha pela causa e por biscoito.','Todo mundo tem cache no navegador. Você tem cash no cofre.']};
   function vshow(){var p=lang==='pt';
     if(vi<0){VD.textContent=p?'Papel ainda não definido. A família está de olho.':'Роль пока не определена. Семья присматривается.';return}
     RR.textContent=RN[vi];VD.textContent=VR[p?'pt':'ru'][vi]}
